@@ -1,6 +1,22 @@
 # KYC Demo on AWS with GPU Instance
+This project demonstrates a GPU-powered KYC / Loan Document Processing workflow using HuggingFace Transformers. Users can upload PDF or text documents, and the backend automatically extracts entities and summarizes content using NLP pipelines. The system leverages GPU acceleration for fast and scalable processing.
 
-Test Application with AWS Instance `g4dn.xlarge` which provide 1 x GPU
+## Test Application
+
+Access Application via browser and upload your document to process.
+
+- Application
+
+![myimage](assets/kyc-app.png)
+
+- GPU Usage
+
+![myimage](assets/gpu-used.png)
+
+- GPU Idel state
+
+![myimage](assets/gpu-idel.png)
+
 
 ## Install docker
 
@@ -89,17 +105,3 @@ docker compose up --build
 ```bash
 docker run -it  huggingface/transformers-pytorch-gpu:4.35.2 bash
 ```
-
-# Test Application
-
-Access Application via browser and upload your document to process.
-
-- Application
-![myimage](assets/kyc-app.png)
-
-- GPU Usage
-![myimage](assets/gpu-used.png)
-
-- GPU Idel state
-![myimage](assets/gup-idel.png)
-
