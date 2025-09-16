@@ -1,4 +1,4 @@
 #!/bin/bash
 
-rsync -avz --delete ./ adnsgpg-vm1:~/code/llm-kyc-demo/
+rsync -avz --delete --exclude='.git/' ./ adnsgpg-vm1:~/code/llm-kyc-demo
 
