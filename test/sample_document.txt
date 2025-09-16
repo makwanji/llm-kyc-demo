@@ -1,0 +1,9 @@
+Full Name: John Doe
+Date of Birth: 1990-01-01
+Address: 123 Main Street, Singapore
+ID Number: S1234567D
+
+Loan Application:
+Amount Requested: SGD 50,000
+Loan Term: 5 years
+Purpose: Home Renovation
